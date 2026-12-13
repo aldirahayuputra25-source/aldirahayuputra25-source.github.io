@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aldi Rahayu Putra — Portofolio Web App</title>
+<meta name="description" content="Portofolio web app buatan Aldi Rahayu Putra, S.Or — guru PJOK, pengajar yoga, dan pembuat alat bantu pendidikan & olahraga.">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--txt:#e6edf3;--mut:#8b949e;--acc:#3fb950;--acc2:#58a6ff;--warn:#d29922}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:rgba(13,17,23,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav b{letter-spacing:.5px}
+nav a.l{color:var(--mut);margin-left:18px;font-size:14px}
+nav a.l:hover{color:var(--txt)}
+.hero{padding:72px 0 48px}
+.tag{display:inline-block;font-size:13px;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:2px 12px;margin-bottom:18px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.15;margin-bottom:14px}
+h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:620px;font-size:17px}
+.btns{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:10px 20px;border-radius:8px;font-weight:600;font-size:14px;border:1px solid var(--line)}
+.btn.p{background:var(--acc);color:#04130a;border-color:var(--acc)}
+.btn:hover{filter:brightness(1.15)}
+.stats{display:flex;gap:32px;margin-top:40px;flex-wrap:wrap}
+.stats div b{display:block;font-size:28px}
+.stats div span{color:var(--mut);font-size:13px}
+section{padding:40px 0}
+h2{font-size:26px;margin-bottom:6px}
+.sub{color:var(--mut);margin-bottom:24px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{background:none;border:1px solid var(--line);color:var(--mut);padding:6px 14px;border-radius:99px;cursor:pointer;font-size:13px}
+.filters button.on{background:var(--acc2);border-color:var(--acc2);color:#031020;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;transition:.2s}
+.card:hover{transform:translateY(-3px);border-color:var(--acc2)}
+.card .ic{font-size:30px;margin-bottom:10px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{color:var(--mut);font-size:14px;flex:1}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.chips i{font-style:normal;font-size:11.5px;background:#21262d;border-radius:6px;padding:2px 8px;color:var(--mut)}
+.st{font-size:12px;margin-bottom:8px}
+.st.live{color:var(--acc)}.st.dev{color:var(--warn)}
+.links{display:flex;gap:14px;font-size:14px;font-weight:600}
+.links a{color:var(--acc2)}
+.links a:hover{text-decoration:underline}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:700px){.about{grid-template-columns:1fr}nav a.l{display:none}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.box ul{list-style:none;color:var(--mut)}
+.box li{padding:4px 0}
+.box li:before{content:"▸ ";color:var(--acc)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:13px;text-align:center;margin-top:30px}
+.hide{display:none}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>&lt;aldi/&gt;</b><div><a class="l" href="#proyek">Proyek</a><a class="l" href="#tentang">Tentang</a><a class="l" href="https://github.com/aldirahayuputra25-source" target="_blank" rel="noopener">GitHub</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+<span class="tag">● Guru PJOK · Pengajar Yoga · Pembuat Web App</span>
+<h1>Halo, saya <span>Aldi Rahayu Putra</span></h1>
+<p>Saya guru PJOK di SMPNP Tunas Global, Depok. Saya membuat web app untuk memudahkan pekerjaan guru, belajar siswa, dan pengukuran olahraga, dari asisten AI sampai alat tes sprint berbasis kamera.</p>
+<div class="btns"><a class="btn p" href="#proyek">Lihat Proyek</a><a class="btn" href="https://github.com/aldirahayuputra25-source" target="_blank" rel="noopener">GitHub saya</a></div>
+<div class="stats"><div><b id="cnt">9</b><span>proyek web app</span></div><div><b>3</b><span>sudah live</span></div><div><b>AI + Firebase</b><span>teknologi utama</span></div></div>
+</div></header>
+
+<section id="proyek"><div class="wrap">
+<h2>Proyek</h2><p class="sub">Semua web app yang saya bangun, dari yang sudah dipakai sampai yang sedang dikembangkan.</p>
+<div class="filters" id="f">
+<button class="on" data-k="all">Semua</button><button data-k="edu">Pendidikan</button><button data-k="sport">Olahraga</button><button data-k="ai">AI</button><button data-k="biz">Bisnis</button>
+</div>
+<div class="grid" id="g">
+
+<article class="card" data-k="edu ai"><div class="ic">🏢</div><span class="st live">● Live (edisi gratis)</span><h3>Kantor Guru Pixel</h3>
+<p>Kantor bergaya pixel-art berisi agen AI (bos + karyawan) yang membuatkan RPP, modul ajar, modul kokurikuler, Prota/ATP, sertifikat, dan absensi untuk guru.</p>
+<div class="chips"><i>Claude API</i><i>Gemini</i><i>Firebase</i><i>JavaScript</i></div>
+<div class="links"><a href="https://pixelagentfree.tiiny.site" target="_blank" rel="noopener">Buka app →</a></div></article>
+
+<article class="card" data-k="edu ai"><div class="ic">🤖</div><span class="st live">● Dipakai belajar</span><h3>REX — Tutor Bahasa Inggris</h3>
+<p>Tutor AI dengan wajah robot ekspresif. Bisa ngobrol, koreksi grammar, menerjemahkan kalimat sehari-hari, dan mode percakapan suara. Riwayat tersimpan otomatis.</p>
+<div class="chips"><i>Claude API</i><i>Voice</i><i>Firebase Realtime DB</i></div></article>
+
+<article class="card" data-k="sport"><div class="ic">⏱️</div><span class="st live">● Live</span><h3>Finish Tracker — Timer Sprint Kamera</h3>
+<p>Timer sprint tanpa alat tambahan. Satu perangkat jadi kontroler (bunyi start), satu lagi kamera yang mendeteksi garis finish. Dipakai untuk tes siswa.</p>
+<div class="chips"><i>Camera API</i><i>Firebase</i><i>Real-time</i></div>
+<div class="links"><a href="https://finishtracker.tiiny.site" target="_blank" rel="noopener">Buka app →</a></div></article>
+
+<article class="card" data-k="biz sport"><div class="ic">🧘</div><span class="st live">● Open source</span><h3>Yogaverse</h3>
+<p>Web untuk booking kelas yoga. Dibuat untuk kebutuhan kelas yoga yang saya ajar.</p>
+<div class="chips"><i>HTML</i><i>CSS</i></div>
+<div class="links"><a href="https://github.com/aldirahayuputra25-source/yogaverse" target="_blank" rel="noopener">Lihat kode →</a></div></article>
+
+<article class="card" data-k="biz sport"><div class="ic">📅</div><span class="st live">● Live</span><h3>Booking Class Web</h3>
+<p>Halaman pemesanan kelas, dipublikasikan lewat GitHub Pages.</p>
+<div class="chips"><i>HTML</i><i>GitHub Pages</i></div>
+<div class="links"><a href="https://aldirahayuputra25-source.github.io/booking-class-web/" target="_blank" rel="noopener">Buka app →</a><a href="https://github.com/aldirahayuputra25-source/booking-class-web" target="_blank" rel="noopener">Kode</a></div></article>
+
+<article class="card" data-k="edu sport"><div class="ic">♟️</div><span class="st dev">◐ Dalam pengembangan</span><h3>Liga Catur Siswa</h3>
+<p>Liga catur online untuk murid: login cukup nama + kelas, saling tantang seperti chess.com, hasil otomatis tercatat dengan poin dan leaderboard.</p>
+<div class="chips"><i>Real-time</i><i>Firebase</i><i>Leaderboard</i></div></article>
+
+<article class="card" data-k="edu"><div class="ic">📚</div><span class="st dev">◐ Dalam pengembangan</span><h3>Perpustakaan Online</h3>
+<p>Perpustakaan digital dengan pembaca flipbook, catatan, riwayat baca per akun, dan leaderboard jumlah buku yang selesai dibaca.</p>
+<div class="chips"><i>PDF Flipbook</i><i>Firebase Hosting</i></div></article>
+
+<article class="card" data-k="sport"><div class="ic">🥋</div><span class="st dev">◐ Dalam pengembangan</span><h3>Skor Pencak Silat</h3>
+<p>Pencatat skor pertandingan: layar utama, 5 perangkat juri, dan 1 perangkat dewan. Input juri tampil langsung. Mendukung tanding dan seni.</p>
+<div class="chips"><i>Real-time</i><i>Multi-device</i></div></article>
+
+<article class="card" data-k="biz"><div class="ic">💌</div><span class="st dev">◐ Dalam pengembangan</span><h3>Undangan Digital</h3>
+<p>Produk undangan digital dalam 3 paket, makin tinggi makin canggih. Link undangan dibagikan lewat hosting statis.</p>
+<div class="chips"><i>HTML/CSS/JS</i><i>Firebase</i></div></article>
+
+</div></div></section>
+
+<section id="tentang"><div class="wrap">
+<h2>Tentang</h2><p class="sub">Guru yang suka membangun alat sendiri.</p>
+<div class="about">
+<div class="box"><ul>
+<li>Guru PJOK kelas 9, SMPNP Tunas Global, Depok</li>
+<li>Pengajar kelas yoga</li>
+<li>Sarjana Olahraga (S.Or), tertarik melanjutkan sport science</li>
+<li>Menulis karya tulis ilmiah tentang identifikasi bakat olahraga</li>
+</ul></div>
+<div class="box"><ul>
+<li>Web app: HTML, CSS, JavaScript</li>
+<li>Backend: Firebase (Realtime DB, Hosting)</li>
+<li>AI: Claude API, Gemini API</li>
+<li>Hosting: GitHub Pages, tiiny.host</li>
+</ul></div>
+</div></div></section>
+
+<footer><div class="wrap">© 2026 Aldi Rahayu Putra · <a href="https://github.com/aldirahayuputra25-source" style="color:var(--acc2)">github.com/aldirahayuputra25-source</a></div></footer>
+
+<script>
+const btns=document.querySelectorAll('#f button'),cards=document.querySelectorAll('#g .card');
+btns.forEach(b=>b.onclick=()=>{btns.forEach(x=>x.classList.remove('on'));b.classList.add('on');
+cards.forEach(c=>c.classList.toggle('hide',b.dataset.k!=='all'&&!c.dataset.k.split(' ').includes(b.dataset.k)))});
+document.getElementById('cnt').textContent=cards.length;
+</script>
+</body>
+</html>
